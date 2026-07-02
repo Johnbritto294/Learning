@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Stackly — Learn by Making</title>
+<meta name="description" content="Stackly is a project-based studio. Learn why we build in public and match with professional mentors to ship real projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- BACKGROUND -->
+<div class="bg-field">
+  <div class="blob blob-1" id="blob1"></div>
+  <div class="blob blob-2" id="blob2"></div>
+  <div class="blob blob-3" id="blob3"></div>
+  <div class="grid-overlay"></div>
+</div>
+
+<!-- NAV -->
+<header id="siteHeader">
+  <div class="wrap">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="logo_saffron_white.webp" alt="Stackly" class="logo-img">
+      </a>
+      <div class="nav-links">
+        <img src="logo_saffron_white.webp" alt="Stackly" class="menu-logo">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="nav-mobile-only">Login</a>
+        <a href="signup.html" class="menu-cta">Apply Now</a>
+      </div>
+      <div class="nav-actions">
+        <a href="login.html" class="nav-login nav-desktop-only">Login</a>
+        <a href="signup.html" class="nav-cta"><span>Apply Now</span></a>
+      </div>
+      <div class="burger" id="burger"><span></span><span></span><span></span></div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ABOUT HERO -->
+<section class="hero about-hero" style="min-height: 80vh; padding: 180px 0 60px; position:relative; overflow:hidden;">
+  <div class="about-hero-bg"></div>
+  <div class="about-hero-overlay"></div>
+  <div class="wrap" style="position:relative;z-index:2;">
+    <div class="section-head reveal" style="max-width: 800px; margin-bottom: 0;">
+      <div class="eyebrow">Our Philosophy</div>
+      <h1 style="font-size: clamp(38px, 5vw, 68px); margin-bottom: 24px;">An atelier for digital craftspeople.</h1>
+      <p style="font-size: 20px; max-width: 680px; line-height: 1.6;">We believe the best way to master design, engineering, writing, or sound is not by consuming hours of recorded slides, but by working alongside experts to ship real things to the public.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip" style="margin-bottom: 60px;">
+  <div class="marquee-track">
+    <span>Orient &amp; Scope</span><span>Build in Public</span><span>Critique &amp; Revise</span><span>Ship &amp; Publish</span>
+    <span>Orient &amp; Scope</span><span>Build in Public</span><span>Critique &amp; Revise</span><span>Ship &amp; Publish</span>
+  </div>
+</div>
+
+<!-- ROADMAP (HOW IT WORKS) -->
+<section class="roadmap" id="roadmap" style="padding-top: 20px;">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">The Method</div>
+      <h2>Four modules. One shipped body of work.</h2>
+      <p>Stackly cohorts run for ten weeks, structured around four checkpoints. Each one ends in a public critique, not a quiz.</p>
+    </div>
+
+    <div class="road-line-wrap">
+      <svg class="road-svg" viewBox="0 0 2 600" preserveAspectRatio="none">
+        <path d="M1 0 L1 600"/>
+        <path class="fill" d="M1 0 L1 600" id="roadFill"/>
+      </svg>
+
+      <div class="road-step reveal">
+        <div class="road-num">01</div>
+        <div class="road-body">
+          <h3>Orient &amp; scope</h3>
+          <p>Pick a real brief from our partner list or bring your own. Your mentor helps you scope something finishable in ten weeks — ambitious, not infinite.</p>
+          <div class="road-tags"><span>Kickoff call</span><span>Brief writing</span><span>Mentor match</span></div>
+        </div>
+      </div>
+      <div class="road-step reveal">
+        <div class="road-num">02</div>
+        <div class="road-body">
+          <h3>Build in public</h3>
+          <p>Weekly studio sessions where you work alongside your cohort. Screen-share, get unstuck, and see how professionals actually structure their process.</p>
+          <div class="road-tags"><span>Live studio</span><span>Pair sessions</span><span>Async feedback</span></div>
+        </div>
+      </div>
+      <div class="road-step reveal">
+        <div class="road-num">03</div>
+        <div class="road-body">
+          <h3>Critique &amp; revise</h3>
+          <p>Present to a panel of working mentors. Critique is specific and unsentimental — the same standard they'd use reviewing a colleague's work.</p>
+          <div class="road-tags"><span>Panel review</span><span>Revision sprint</span></div>
+        </div>
+      </div>
+      <div class="road-step reveal">
+        <div class="road-num">04</div>
+        <div class="road-body">
+          <h3>Ship &amp; publish</h3>
+          <p>Launch the finished piece publicly — a live site, a deployed app, a published piece — and add it to your Stackly portfolio, indexed for hiring partners.</p>
+          <div class="road-tags"><span>Public launch</span><span>Portfolio page</span><span>Hiring intro</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PHILOSOPHY SECTION -->
+<section class="philosophy-section reveal">
+  <div class="wrap philosophy-grid">
+    <div class="philosophy-copy">
+      <div class="eyebrow">Our Philosophy</div>
+      <h2>Apprenticeship Redefined for the Digital Age.</h2>
+      <p>Traditional education focuses on abstract theory and testing. We believe the fastest way to master a craft is by building in public alongside seasoned mentors. Our curriculum is structured around high-frequency feedback loops, replicating a senior-to-junior engineer or designer relationship in a modern product team.</p>
+      <div class="phil-stats">
+        <div class="phil-stat"><strong>1:1</strong><span>PR Code Reviews</span></div>
+        <div class="phil-stat"><strong>4x</strong><span>Weekly Sprints</span></div>
+        <div class="phil-stat"><strong>100%</strong><span>Real-World Projects</span></div>
+      </div>
+    </div>
+    <div class="philosophy-img-container">
+      <img src="about_sprint.webp" alt="Design Sprint" class="philosophy-img">
+    </div>
+  </div>
+</section>
+
+<!-- THE ATELIER MANIFESTO -->
+<section class="manifesto-section reveal" style="padding: 100px 0;">
+  <div class="wrap manifesto-grid">
+    <div class="manifesto-copy">
+      <div class="eyebrow">The Manifesto</div>
+      <h2>Our core pillars of software &amp; design craft.</h2>
+      <p>We reject standard textbook learning. Here is our direct blueprint for mastering digital execution.</p>
+      
+      <div class="manifesto-tabs">
+        <div class="manifesto-tab active" data-pillar="loops">
+          <strong>Pillar 01</strong>
+          <span>High-Frequency Feedback Loops</span>
+        </div>
+        <div class="manifesto-tab" data-pillar="lectures">
+          <strong>Pillar 02</strong>
+          <span>Zero Passive Lectures</span>
+        </div>
+        <div class="manifesto-tab" data-pillar="standard">
+          <strong>Pillar 03</strong>
+          <span>Production-Level Standards</span>
+        </div>
+      </div>
+    </div>
+    
+    <div class="manifesto-display-panel">
+      <div class="manifesto-image-wrap">
+        <img src="manifesto_atelier.webp" alt="Atelier Manifesto" class="manifesto-img">
+      </div>
+      <div class="manifesto-desc-box" id="manifestoDescBox">
+        <p>Critique happens daily. Mentorship isn't a bi-weekly friendly check-in; it's a tight code review, design overlay, and direct line iteration. We build under authentic industry friction.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLING SECTION -->
+<section class="tooling-section reveal">
+  <div class="wrap tooling-grid">
+    <div class="tooling-img-container">
+      <img src="industry_tooling.webp" alt="Industry Tooling" class="tooling-img">
+    </div>
+    <div class="tooling-copy">
+      <div class="eyebrow">Professional Tooling</div>
+      <h2>Build with standard systems.</h2>
+      <p>We don't use proprietary learning management systems or simplified sandboxes. You'll build and collaborate inside the exact same environments utilized by active product teams worldwide. Our students compile locally, test systematically, and ship continuously.</p>
+      <ul class="tooling-list">
+        <li><strong>Designers:</strong> Component libraries, variable setups, and auto-layouts in Figma.</li>
+        <li><strong>Engineers:</strong> Branching, rebasing, and pull requests in Git &amp; GitHub.</li>
+        <li><strong>Writers &amp; Audio:</strong> Professional markdown editors and digital workstations.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- BUILD IN PUBLIC SECTION -->
+<section class="build-in-public-section reveal">
+  <div class="wrap public-grid">
+    <div class="public-copy">
+      <div class="eyebrow">Transparency</div>
+      <h2>Building our craft in public.</h2>
+      <p>At Stackly, we believe learning shouldn't happen behind closed doors. Our students share their raw process, draft wireframes, commit histories, and bug struggles publicly on Twitter, GitHub, and Figma. This habit replicates a professional product environment and builds a real portfolio footprint.</p>
+      <div class="public-details">
+        <div class="detail-row">
+          <strong>Git Histories</strong>
+          <span>We value clean pull requests, commit messages, and documentation structures.</span>
+        </div>
+        <div class="detail-row">
+          <strong>Public Demos</strong>
+          <span>Graduates share demo walkthrough videos detailing the "why" behind their architecture.</span>
+        </div>
+      </div>
+    </div>
+    <div class="public-img-container">
+      <img src="build_in_public.webp" alt="Build in Public" class="public-img">
+    </div>
+  </div>
+</section>
+
+<!-- MENTORS -->
+<section class="mentors" id="mentors">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Studio leads</div>
+      <h2>Taught by people still doing the work</h2>
+      <p>Every mentor ships professionally between cohorts. Hover a card to read their focus.</p>
+    </div>
+    <div class="mentor-grid" id="mentorGrid"></div>
+  </div>
+</section>
+
+<!-- SHOWCASE (STUDENT WORK) -->
+<section class="showcase" id="showcase">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Student work</div>
+      <h2>Fresh off the critique table</h2>
+      <p>A rotating sample of what shipped last cohort — real briefs, real constraints, real launches.</p>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="wrap">
+    <div class="cta-shell reveal-scale">
+      <div class="eyebrow" style="justify-content:center;">Ready to ship?</div>
+      <h2>Join an upcoming cohort and build something beautiful.</h2>
+      <p>Apply in minutes. Receive feedback directly from a mentor on your focus area.</p>
+      <a href="courses.html" class="btn-primary" style="display:inline-flex;">
+        Explore Cohorts &amp; pricing
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="index.html" class="logo">
+          <img src="logo_saffron_white.webp" alt="Stackly" class="logo-img">
+        </a>
+        <p>A project-based studio for people who'd rather ship one real thing than collect ten certificates.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Twitter"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V8z"/><path d="M10 9l5 3-5 3V9z"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Studio</h5>
+        <ul>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Hiring partners</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Learning Paths</a></li>
+          <li><a href="#">Workshops</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="courses.html#faq">FAQ</a></li>
+          <li><a href="#">Financing</a></li>
+          <li><a href="#">Gift a seat</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Community</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Stay in the loop</h5>
+        <div class="foot-form">
+          <input type="email" placeholder="you@email.com">
+          <button>Notify me</button>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Stackly Studio. All rights reserved.</span>
+      <span>Made for people who finish things.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="var(--parchment)" stroke-width="1.8"><path d="M8 13V3M3 8l5-5 5 5"/></svg>
+</button>
+
+<script src="main.js"></script>
+<script>
+/* ============================================================
+   MENTORS RENDER
+   ============================================================ */
+const mentors = [
+  {name:'Rae Solberg',role:'Product Design · Figma',bio:'Leads design at a Series B fintech. Teaches interaction and systems thinking.',skills:['Figma','Systems','Motion'],img:'mentor_rae.webp'},
+  {name:'Dev Okafor',role:'Backend Engineering',bio:'Staff engineer, distributed systems. Focuses on clean architecture and code review craft.',skills:['Node','Postgres','APIs'],img:'mentor_dev.webp'},
+  {name:'Junko Amaya',role:'Fiction Editor',bio:'Editor at a literary quarterly. Runs the narrative structure and voice workshops.',skills:['Structure','Voice','Editing'],img:'mentor_junko.webp'},
+  {name:'Theo Marchetti',role:'Sound Designer',bio:'Scores indie film and games. Teaches foley, mixing, and mastering foundations.',skills:['Ableton','Mixing','Foley'],img:'mentor_theo.webp'},
+];
+const mentorGrid = document.getElementById('mentorGrid');
+if (mentorGrid) {
+  mentorGrid.innerHTML = mentors.map((m,i)=>`
+    <div class="mentor-card reveal">
+      <div class="mentor-inner">
+        <div class="mentor-face front">
+          <div class="m-img"><img src="${m.img}" alt="${m.name}"></div>
+          <div class="m-info"><h4>${m.name}</h4><span>${m.role}</span></div>
+        </div>
+        <div class="mentor-face back">
+          <p>${m.bio}</p>
+          <div class="skills">${m.skills.map(s=>`<span>${s}</span>`).join('')}</div>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+/* ============================================================
+   GALLERY (SHOWCASE) RENDER
+   ============================================================ */
+const galleryPieces = [
+  {big:true, title:'Fintech Onboarding Redesign', tag:'Design · Cohort 14', img:'design.webp'},
+  {title:'Realtime Chat App', tag:'Code · Cohort 13', img:'code.webp'},
+  {title:'Field Notes: Volume One', tag:'Writing · Cohort 14', img:'writing.webp'},
+  {title:'Short Film Score', tag:'Sound · Cohort 12', img:'sound.webp'},
+  {title:'Grocery Delivery Rebrand', tag:'Design · Cohort 13', img:'design.webp'},
+  {title:'Weather API Dashboard', tag:'Code · Cohort 14', img:'code.webp'},
+];
+const galleryGrid = document.getElementById('galleryGrid');
+if (galleryGrid) {
+  galleryGrid.innerHTML = galleryPieces.map(p=>`
+    <div class="g-item ${p.big?'big':''} reveal">
+      <div class="g-card">
+        <img src="${p.img}" alt="${p.title}">
+        <div class="g-overlay"><div><h5>${p.title}</h5><span>${p.tag}</span></div></div>
+      </div>
+    </div>
+  `).join('');
+}
+
+/* ============================================================
+   MANIFESTO SWITCHERS SCRIPT
+   ============================================================ */
+const manifestoPillars = {
+  loops: 'Critique happens daily. Mentorship isn\'t a bi-weekly friendly check-in; it\'s a tight code review, design overlay, and direct line iteration. We build under authentic industry friction.',
+  lectures: 'Passive listening breeds complacency. Our students spend zero hours watching slides or listening to prerecorded monologues. You will learn by building real projects from hour one.',
+  standard: 'Everything we ship is live. We require clean Git histories, lint-free systems, performant responsive layouts, and proper component architectures that you can show hiring leads immediately.'
+};
+document.querySelectorAll('.manifesto-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.manifesto-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+    const pillar = tab.dataset.pillar;
+    const desc = manifestoPillars[pillar];
+    const box = document.getElementById('manifestoDescBox');
+    if (box && desc) {
+      box.style.opacity = 0;
+      setTimeout(() => {
+        box.innerHTML = `<p>${desc}</p>`;
+        box.style.opacity = 1;
+      }, 150);
+    }
+  });
+});
+</script>
+</body>
+</html>

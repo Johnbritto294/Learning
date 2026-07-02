@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stackly â€” Learn by Making</title>
+<meta name="description" content="Stackly is a project-based learning platform. Ship real work in design, code, writing and music alongside mentors who use these skills professionally.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- PRELOADER -->
+<div id="preloader">
+  <img class="pre-logo" src="logo_saffron_white.webp" alt="Stackly Logo">
+  <div class="pre-bar"></div>
+  <div class="pre-pct" id="prePct">Loading Stackly â€” 0%</div>
+</div>
+
+<!-- BACKGROUND -->
+<div class="bg-field">
+  <div class="blob blob-1" id="blob1"></div>
+  <div class="blob blob-2" id="blob2"></div>
+  <div class="blob blob-3" id="blob3"></div>
+  <div class="grid-overlay"></div>
+</div>
+
+<!-- NAV -->
+<header id="siteHeader">
+  <div class="wrap">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="logo_saffron_white.webp" alt="Stackly" class="logo-img">
+      </a>
+      <div class="nav-links">
+        <img src="logo_saffron_white.webp" alt="Stackly" class="menu-logo">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="nav-mobile-only">Login</a>
+        <a href="signup.html" class="menu-cta">Apply Now</a>
+      </div>
+      <div class="nav-actions">
+        <a href="login.html" class="nav-login nav-desktop-only">Login</a>
+        <a href="signup.html" class="nav-cta"><span>Apply Now</span></a>
+      </div>
+      <div class="burger" id="burger"><span></span><span></span><span></span></div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg-canvas">
+    <div class="hero-gradient"></div>
+    <div class="hero-grid-overlay"></div>
+    <div class="hero-particles" id="heroParticles"></div>
+  </div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow hero-premium" style="animation-delay:0.1s;">Cohort-based · project-first</div>
+      <h1 class="hero-premium-title" style="animation-delay:0.2s;">Learn a craft <em>by shipping</em><br>real work, not slides.</h1>
+      <p class="hero-premium" style="animation-delay:0.3s;">Stackly pairs you with working professionals in design, code, writing and sound. Every module ends with something you actually publish — not a certificate that sits in a folder.</p>
+      <div class="hero-actions hero-premium" style="animation-delay:0.4s;">
+        <a href="courses.html" class="btn-primary btn-glow">
+          <span>Explore cohorts</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </a>
+        <a href="about.html#showcase" class="btn-ghost">
+          <span class="play-ring">
+            <svg width="12" height="12" viewBox="0 0 12 12" fill="var(--gold)"><path d="M2 1l9 5-9 5V1z"/></svg>
+          </span>
+          See student work
+        </a>
+      </div>
+      <div class="hero-proof hero-premium" style="animation-delay:0.5s;">
+        <div><strong data-count="12400">0</strong><span>Projects shipped</span></div>
+        <div><strong data-count="96">0</strong><span>% cohort completion</span></div>
+        <div><strong data-count="340">0</strong><span>Working mentors</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="orbit-ring"><div class="orbit-dot"></div></div>
+      <div class="card-stack" id="cardStack">
+        <div class="float-card fc-1">
+          <div class="thumb skeleton-load">
+            <img src="design.webp" alt="Interaction Design" class="card-img-reveal">
+          </div>
+          <h4>Interaction Design</h4>
+          <p>Prototype a live product flow in Figma with weekly critique.</p>
+          <div class="meta"><span>Module 02</span><span>Live now</span></div>
+        </div>
+        <div class="float-card fc-2">
+          <div class="thumb skeleton-load">
+            <img src="code.webp" alt="Full-Stack Systems" class="card-img-reveal">
+          </div>
+          <h4>Full-Stack Systems</h4>
+          <p>Ship an API-backed app reviewed by a senior engineer.</p>
+          <div class="meta"><span>Module 04</span><span>3 seats left</span></div>
+        </div>
+        <div class="float-card fc-3">
+          <div class="thumb skeleton-load">
+            <img src="writing.webp" alt="Narrative Writing" class="card-img-reveal">
+          </div>
+          <h4>Narrative Writing</h4>
+          <p>Draft, table-read, and publish a short serialized piece.</p>
+          <div class="meta"><span>Module 01</span><span>Open enrol</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-cue"><div class="line"></div><span>Scroll</span></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-strip">
+  <div class="marquee-track">
+    <span>Product Design</span><span>Frontend Engineering</span><span>Narrative Writing</span><span>Sound Design</span><span>Illustration</span><span>Data Storytelling</span><span>Motion Design</span><span>Backend Systems</span>
+    <span>Product Design</span><span>Frontend Engineering</span><span>Narrative Writing</span><span>Sound Design</span><span>Illustration</span><span>Data Storytelling</span><span>Motion Design</span><span>Backend Systems</span>
+  </div>
+</div>
+
+<!-- STATS -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stats-grid reveal-scale">
+      <div class="stat-cell"><strong data-count="52">0</strong><span>Countries represented in the last cohort</span></div>
+      <div class="stat-cell"><strong data-count="4.9" data-decimal="1">0</strong><span>Average mentor rating out of 5</span></div>
+      <div class="stat-cell"><strong data-count="78">0</strong><span>% of grads hired or promoted within 6 months</span></div>
+      <div class="stat-cell"><strong data-count="18">0</strong><span>Hours of live studio time per week</span></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- THE STUDIO EXPERIENCE -->
+<section class="studio-experience-section reveal">
+  <div class="wrap experience-grid">
+    <div class="experience-img-container">
+      <img src="studio_workspace.webp" alt="Stackly Workspace" class="experience-img">
+    </div>
+    <div class="experience-copy">
+      <div class="eyebrow">The Studio Experience</div>
+      <h2>A space built for creators, not listeners.</h2>
+      <p>Forget passive lectures and multiple-choice quizzes. Stackly's virtual studio runs on daily design and development sprints. You'll join live workspace huddles, map out features on real-time boards, and get direct feedback from industry leaders who build product systems daily.</p>
+      <div class="experience-bullets">
+        <div class="bullet-item">
+          <strong>Daily Sprints</strong>
+          <span>Micro-deadlines that keep you building momentum.</span>
+        </div>
+        <div class="bullet-item">
+          <strong>Live Co-working</strong>
+          <span>Hop into video-sprint rooms with your cohort peers.</span>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- CURRICULUM PREVIEW SECTION -->
+<section class="curriculum-preview-section reveal">
+  <div class="wrap curriculum-grid">
+    <div class="curriculum-copy">
+      <div class="eyebrow">The Curriculum</div>
+      <h2>Production-ready curriculum.</h2>
+      <p>Our courses don't exist in a vacuum. We reverse-engineered our tracks from the exact skills, habits, and architectural choices required of mid-to-senior engineers and designers at leading startups. You'll build systems under real constraints: latency limits, responsive states, and performance profiling.</p>
+      <div class="curriculum-details">
+        <div class="detail-row">
+          <strong>Strict Constraints</strong>
+          <span>All project builds must load in under 2 seconds and contain clean version histories.</span>
+        </div>
+        <div class="detail-row">
+          <strong>Production Deploys</strong>
+          <span>Every capstone is deployed to live staging environments under custom domains.</span>
+        </div>
+      </div>
+    </div>
+    <div class="curriculum-img-container">
+      <img src="curriculum_preview.webp" alt="Curriculum Setup" class="curriculum-img">
+    </div>
+  </div></div>
+</section>
+
+<!-- ALUMNI SECTION -->
+<section class="alumni-section reveal">
+  <div class="wrap alumni-grid">
+    <div class="alumni-img-container">
+      <img src="alumni_network.webp" alt="Alumni Network" class="alumni-img">
+    </div>
+    <div class="alumni-copy">
+      <div class="eyebrow">The Network</div>
+      <h2>Join a lifelong alumni network.</h2>
+      <p>Your relationship with Stackly doesn't end when your cohort finishes. All graduates receive permanent, lifelong access to our global Slack/Discord alumni networks, active weekly huddles, peer reviews, and private hiring partner channels listing off-market opportunities.</p>
+      <ul class="alumni-list">
+        <li><strong>Weekly Hangouts:</strong> Drop in on Friday huddles to chat about current projects.</li>
+        <li><strong>Private Jobs Board:</strong> Direct referrals from alumni working at Stripe, Apple, and Figma.</li>
+      </ul>
+    </div>
+  </div></div>
+</section>
+
+<!-- FEATURED COHORTS PREVIEW -->
+<section class="courses">
+  <div class="wrap">
+    <div class="section-top reveal">
+      <div class="section-head" style="margin-bottom:0;">
+        <div class="eyebrow">Featured Cohorts</div>
+        <h2>Master a specialized craft</h2>
+      </div>
+      <a href="courses.html" class="btn-ghost" style="margin-bottom:12px;">
+        Explore all 6 cohorts
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" style="margin-left: 6px;"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+    </div>
+
+    <div class="course-grid" id="coursePreviewGrid">
+      <!-- Dynamic Preview Cards (3 items) -->
+    </div>
+  </div></div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="wrap">
+    <div class="section-head reveal" style="margin-left:auto;margin-right:auto;text-align:center;">
+      <div class="eyebrow" style="justify-content:center;">Field notes</div>
+      <h2>What graduates say after week ten</h2>
+    </div>
+    <div class="t-shell reveal-scale">
+      <div class="t-quote-mark">"</div>
+      <div class="t-track" id="tTrack"></div>
+      <div class="t-dots" id="tDots"></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- CAREER & TALENT NETWORK -->
+<section class="career-network-section reveal" style="padding: 100px 0;">
+  <div class="wrap career-grid">
+    <div class="career-copy">
+      <div class="eyebrow">Hiring Partners</div>
+      <h2>Match directly with global product teams.</h2>
+      <p>We partner with leading teams at Stripe, Vercel, Linear, and Figma. Top graduates are fast-tracked into technical review loops, bypassing the traditional resume screen.</p>
+      
+      <!-- Interactive Widget -->
+      <div class="interactive-matcher">
+        <div class="matcher-tabs">
+          <button class="matcher-tab active" data-role="design">UI Designer</button>
+          <button class="matcher-tab" data-role="code">Full-Stack Dev</button>
+          <button class="matcher-tab" data-role="sound">Sound Designer</button>
+        </div>
+        <div class="matcher-display" id="matcherDisplay">
+          <div class="match-info">
+            <strong>Figma Lead Intern</strong>
+            <span>Active match for Design Cohort grads. Focuses on design token integration and Figma variable setups.</span>
+            <div class="match-meta">
+              <span>Est. Salary: $120k - $140k</span>
+              <span>3 slots open</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="career-img-container">
+      <img src="talent_network.webp" alt="Talent Network" class="career-img">
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="wrap">
+    <div class="cta-shell reveal-scale">
+      <div class="eyebrow" style="justify-content:center;">Applications open</div>
+      <h2>Ten weeks from now, you could have something real to show for it.</h2>
+      <p>The next cohort starts soon. Applications take about eight minutes and mentors read every one.</p>
+      <a href="signup.html" class="btn-primary" style="display:inline-flex;">
+        Register
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+    </div>
+  </div></div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="index.html" class="logo">
+          <img src="logo_saffron_white.webp" alt="Stackly" class="logo-img">
+        </a>
+        <p>A project-based studio for people who'd rather ship one real thing than collect ten certificates.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Twitter"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V8z"/><path d="M10 9l5 3-5 3V9z"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Studio</h5>
+        <ul>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Hiring partners</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Learning Paths</a></li>
+          <li><a href="#">Workshops</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="courses.html#faq">FAQ</a></li>
+          <li><a href="#">Financing</a></li>
+          <li><a href="#">Gift a seat</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Community</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Stay in the loop</h5>
+        <div class="foot-form">
+          <input type="email" placeholder="you@email.com">
+          <button>Notify me</button>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>Â© 2026 Stackly Studio. All rights reserved.</span>
+      <span>Made for people who finish things.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="var(--parchment)" stroke-width="1.8"><path d="M8 13V3M3 8l5-5 5 5"/></svg>
+</button>
+
+<script src="main.js"></script>
+<script>
+/* ============================================================
+   HERO PARTICLES
+   ============================================================ */
+(function(){
+  const canvas = document.getElementById('heroParticles');
+  if(!canvas) return;
+  const ctx = canvas.getContext('2d');
+  let w,h,pts=[];
+  function resize(){
+    w=canvas.width=canvas.offsetWidth;
+    h=canvas.height=canvas.offsetHeight;
+  }
+  resize();
+  const count=60;
+  for(let i=0;i<count;i++){
+    pts.push({
+      x:Math.random()*w,y:Math.random()*h,
+      r:Math.random()*1.8+0.6,
+      dx:(Math.random()-0.5)*0.3,dy:(Math.random()-0.5)*0.3,
+      o:Math.random()*0.5+0.15
+    });
+  }
+  let raf;
+  function draw(){
+    ctx.clearRect(0,0,w,h);
+    pts.forEach(p=>{
+      p.x+=p.dx;p.y+=p.dy;
+      if(p.x<0)p.x=w;if(p.x>w)p.x=0;
+      if(p.y<0)p.y=h;if(p.y>h)p.y=0;
+      ctx.beginPath();
+      ctx.arc(p.x,p.y,p.r,0,Math.PI*2);
+      ctx.fillStyle=`rgba(255,255,255,${p.o})`;
+      ctx.fill();
+    });
+    raf=requestAnimationFrame(draw);
+  }
+  draw();
+  window.addEventListener('resize',resize);
+})()
+
+/* ============================================================
+   HERO CARD 3D TILT ON MOUSE
+   ============================================================ */
+const stack = document.getElementById('cardStack');
+const heroVisual = document.querySelector('.hero-visual');
+if (stack && heroVisual) {
+  heroVisual.addEventListener('mousemove', e=>{
+    const r = e.currentTarget.getBoundingClientRect();
+    const px = (e.clientX-r.left)/r.width-0.5;
+    const py = (e.clientY-r.top)/r.height-0.5;
+    stack.style.transform = `rotateY(${px*14}deg) rotateX(${-py*14}deg)`;
+  });
+  heroVisual.addEventListener('mouseleave', ()=>{
+    stack.style.transform = 'rotateY(0) rotateX(0)';
+  });
+}
+
+/* ============================================================
+   FEATURED COHORTS RENDER (3 items)
+   ============================================================ */
+const courseImages = {
+  design: 'design.webp',
+  code: 'code.webp',
+  writing: 'writing.webp',
+  sound: 'sound.webp'
+};
+const mentorImages = {
+  'Rae Solberg': 'mentor_rae.webp',
+  'Dev Okafor': 'mentor_dev.webp',
+  'Junko Amaya': 'mentor_junko.webp',
+  'Theo Marchetti': 'mentor_theo.webp'
+};
+const previewCourses = [
+  {cat:'design',badge:'Live cohort',title:'Interaction Design Studio',desc:'Design and prototype a real product flow, critiqued weekly by a senior product designer.',mentor:'Rae Solberg',price:'$890',cls:'design'},
+  {cat:'code',badge:'3 seats left',title:'Full-Stack Systems',desc:'Build and deploy an API-backed application with a working engineer reviewing your PRs.',mentor:'Dev Okafor',price:'$960',cls:'code'},
+  {cat:'writing',badge:'Open enrol',title:'Narrative Writing Lab',desc:'Draft, workshop and publish a serialized short piece with a working fiction editor.',mentor:'Junko Amaya',price:'$640',cls:'writing'},
+];
+const previewGrid = document.getElementById('coursePreviewGrid');
+if (previewGrid) {
+  previewGrid.innerHTML = previewCourses.map(c=>`
+    <div class="course-card reveal" data-cat="${c.cat}">
+      <div class="course-thumb"><img src="${courseImages[c.cls]}" alt="${c.title}"><span class="course-badge">${c.badge}</span></div>
+      <div class="course-body">
+        <span class="course-cat">${c.cat}</span>
+        <h3>${c.title}</h3>
+        <p>${c.desc}</p>
+        <div class="course-foot">
+          <div class="mentor-mini">
+            <img class="av" src="${mentorImages[c.mentor] || 'mentor_rae.webp'}" alt="${c.mentor}">
+            ${c.mentor}
+          </div>
+          <div class="course-price">${c.price}</div>
+        </div>
+      </div>
+    </div>
+  `).join('');
+  
+  document.querySelectorAll('.course-card').forEach(el=>{
+    el.addEventListener('mousemove', e=>{
+      const r = el.getBoundingClientRect();
+      const px = (e.clientX-r.left)/r.width-0.5;
+      const py = (e.clientY-r.top)/r.height-0.5;
+      el.style.transform = `perspective(900px) rotateY(${px*6}deg) rotateX(${-py*6}deg) translateY(-4px)`;
+    });
+    el.addEventListener('mouseleave', ()=> el.style.transform = '');
+  });
+}
+
+/* ============================================================
+   TESTIMONIALS SLIDER
+   ============================================================ */
+const testimonials = [
+  {quote:'I shipped more in ten weeks at Stackly than in two years of tutorials. The critique was blunt in the best way.',name:'Priya Nataraj',role:'now Product Designer @ a Series A startup',color:'#dfa13d'},
+  {quote:'My mentor reviewed my pull requests like I was already on his team. That pressure is exactly what I needed.',name:'Marcus Reid',role:'now Backend Engineer',color:'#3fa39a'},
+  {quote:'I finally finished something instead of endlessly outlining it. Publishing in week ten was terrifying and great.',name:'Elin KovaÄ',role:'independent writer',color:'#e2604a'},
+];
+const tTrack = document.getElementById('tTrack');
+const tDots = document.getElementById('tDots');
+const testimonialAvatars = {
+  'Priya Nataraj': 'mentor_rae.webp',
+  'Marcus Reid': 'mentor_dev.webp',
+  'Elin KovaÄ': 'mentor_junko.webp'
+};
+if (tTrack && tDots) {
+  tTrack.innerHTML = testimonials.map((t,i)=>`
+    <div class="t-slide ${i===0?'active':''}">
+      <p>${t.quote}</p>
+      <div class="t-person">
+        <img src="${testimonialAvatars[t.name] || 'mentor_rae.webp'}" alt="${t.name}">
+        <strong>${t.name}</strong><span>${t.role}</span>
+      </div>
+    </div>
+  `).join('');
+  tDots.innerHTML = testimonials.map((_,i)=>`<button class="${i===0?'active':''}" data-i="${i}"></button>`).join('');
+  let tCur = 0;
+  function showT(i){
+    document.querySelectorAll('.t-slide').forEach((s,idx)=>s.classList.toggle('active',idx===i));
+    document.querySelectorAll('.t-dots button').forEach((d,idx)=>d.classList.toggle('active',idx===i));
+    tCur = i;
+  }
+  tDots.querySelectorAll('button').forEach(b=>b.addEventListener('click', ()=>showT(parseInt(b.dataset.i))));
+  setInterval(()=>showT((tCur+1)%testimonials.length), 5200);
+}
+
+/* ============================================================
+   CAREER MATCHERS SCRIPT
+   ============================================================ */
+const matcherData = {
+  design: {
+    role: 'Figma Lead Intern',
+    desc: 'Active match for Design Cohort grads. Focuses on design token integration, interactive states, and Figma variables.',
+    salary: '$120k - $140k',
+    slots: '3 slots open'
+  },
+  code: {
+    role: 'Stripe Junior Software Engineer',
+    desc: 'Active match for Full-Stack Systems grads. Focuses on API integration, schema design, and latency optimization.',
+    salary: '$135k - $160k',
+    slots: '2 slots open'
+  },
+  sound: {
+    role: 'Linear Sound Designer (Contract)',
+    desc: 'Active match for Sound Design grads. Focuses on micro-interaction audio design, sound branding, and asset libraries.',
+    salary: '$110k - $130k',
+    slots: '1 slot open'
+  }
+};
+document.querySelectorAll('.matcher-tab').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.matcher-tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const role = btn.dataset.role;
+    const data = matcherData[role];
+    const display = document.getElementById('matcherDisplay');
+    if (display && data) {
+      display.style.opacity = 0;
+      display.style.transform = 'translateY(10px)';
+      setTimeout(() => {
+        display.innerHTML = `
+          <div class="match-info">
+            <strong>${data.role}</strong>
+            <span>${data.desc}</span>
+            <div class="match-meta">
+              <span>Est. Salary: ${data.salary}</span>
+              <span>${data.slots}</span>
+            </div>
+          </div>
+        `;
+        display.style.opacity = 1;
+        display.style.transform = 'translateY(0)';
+      }, 200);
+    }
+  });
+});
+</script>
+</body>
+</html>
+

@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Stackly</title>
+<meta name="description" content="Perspectives on design, engineering, narrative, and sound craft from the mentors at Stackly.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- BACKGROUND -->
+<div class="bg-field">
+  <div class="blob blob-1" id="blob1"></div>
+  <div class="blob blob-2" id="blob2"></div>
+  <div class="blob blob-3" id="blob3"></div>
+  <div class="grid-overlay"></div>
+</div>
+
+<!-- NAV -->
+<header id="siteHeader">
+  <div class="wrap">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="logo_saffron_white.webp" alt="Stackly" class="logo-img">
+      </a>
+      <div class="nav-links">
+        <img src="logo_saffron_white.webp" alt="Stackly" class="menu-logo">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="blog.html" class="active">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="nav-mobile-only">Login</a>
+        <a href="signup.html" class="menu-cta">Apply Now</a>
+      </div>
+      <div class="nav-actions">
+        <a href="login.html" class="nav-login nav-desktop-only">Login</a>
+        <a href="signup.html" class="nav-cta"><span>Apply Now</span></a>
+      </div>
+      <div class="burger" id="burger"><span></span><span></span><span></span></div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- BLOG HERO -->
+<section class="hero" style="min-height: 70vh; padding: 180px 0 40px;">
+  <div class="wrap">
+    <div class="section-head reveal" style="max-width: 800px; margin-bottom: 0;">
+      <div class="eyebrow">The Atelier Journal</div>
+      <h1 style="font-size: clamp(38px, 5vw, 68px); margin-bottom: 24px;">Perspectives on craft, code, and design.</h1>
+      <p style="font-size: 20px; max-width: 600px; line-height: 1.6;">Essays and tutorials on digital building, scoping, and finishing written by the studio leads who practice these skills daily.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED CREATOR SPOTLIGHT -->
+<section class="spotlight-section reveal">
+  <div class="wrap spotlight-grid">
+    <div class="spotlight-copy">
+      <span class="spotlight-badge">Student Spotlight</span>
+      <h2>Building a Fintech Dashboard: How Sarah Lin Shipped Her Capstone Project in Cohort 12</h2>
+      <p>We sat down with Sarah Lin, a graduate of the Interaction Design Studio, to discuss how she prototyped and launched her fintech Capstone project. Sarah explains her weekly critique sprints, Figma file organization, and how she got hired within four months of graduating.</p>
+      <div class="spotlight-meta">
+        <strong>Sarah Lin</strong>
+        <span>Cohort 12 Graduate</span>
+      </div>
+      <a href="#" class="btn-ghost" onclick="event.preventDefault(); alert('Sarah Lin\'s case study is coming soon!');">Read case study <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" style="margin-left: 6px;"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+    </div>
+    <div class="spotlight-img-container">
+      <img src="grad_spotlight.webp" alt="Sarah Lin" class="spotlight-img">
+    </div>
+  </div>
+</section>
+
+<!-- ARTICLES GRID -->
+<section class="blog-section" style="padding-top: 20px;">
+  <div class="wrap">
+    <div class="blog-grid" id="blogGrid">
+      <!-- Blog Cards statically/dynamically rendered -->
+    </div>
+  </div>
+</section>
+
+<!-- ATELIER SESSIONS PODCAST -->
+<section class="podcast-section reveal" style="padding: 100px 0;">
+  <div class="wrap podcast-grid">
+    <div class="podcast-copy">
+      <div class="eyebrow">Atelier Sessions</div>
+      <h2>Audio huddles with lead mentors.</h2>
+      <p>Listen to raw, unedited scoping huddles and engineering reviews. Check out our latest masterclasses on design systems and server latency.</p>
+      
+      <!-- Interactive Audio Player -->
+      <div class="audio-player-widget">
+        <div class="player-cover">
+          <div class="player-play-btn" id="playBtn">
+            <svg class="play-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            <svg class="pause-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="display:none;"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+          </div>
+          <div class="player-meta">
+            <span class="now-playing-label">Now Playing</span>
+            <strong id="playerTitle">Episode 42: Bezier Curves & UI Ease Curves</strong>
+            <span id="playerHost">Host: Sam Whitcombe</span>
+          </div>
+        </div>
+        
+        <div class="player-progress">
+          <div class="progress-bar">
+            <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+          </div>
+          <div class="time-row">
+            <span id="timeStart">0:00</span>
+            <span id="timeEnd">18:42</span>
+          </div>
+        </div>
+        
+        <div class="playlist-tracks">
+          <div class="playlist-track active" data-id="tr1">
+            <span>Bezier Curves & UI Ease Curves</span>
+            <small>18:42</small>
+          </div>
+          <div class="playlist-track" data-id="tr2">
+            <span>Distributed Cache Replications</span>
+            <small>24:15</small>
+          </div>
+          <div class="playlist-track" data-id="tr3">
+            <span>Figma Tokens & Design Ops</span>
+            <small>15:30</small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="podcast-img-container">
+      <img src="podcast_sessions.webp" alt="Atelier Podcast" class="podcast-img">
+    </div>
+  </div>
+</section>
+
+<!-- BOOKSHELF SECTION -->
+<section class="bookshelf-section reveal">
+  <div class="wrap bookshelf-grid">
+    <div class="bookshelf-img-container">
+      <img src="builders_bookshelf.webp" alt="Bookshelf" class="bookshelf-img">
+    </div>
+    <div class="bookshelf-copy">
+      <div class="eyebrow">The Builder's Shelf</div>
+      <h2>Curated literature on digital craft.</h2>
+      <p>Weekly reading lists curated by our mentors, featuring essential design systems guidance, engineering patterns documentation, and creative methodology case studies. We believe that studying masterfully crafted products is key to building them.</p>
+      <div class="shelf-highlights">
+        <div class="highlight-item">
+          <strong>Design Systems: Theory &amp; Practice</strong>
+          <span>Exploring token scaling, variables, and typography systems.</span>
+        </div>
+        <div class="highlight-item">
+          <strong>The Architecture of Microservices</strong>
+          <span>A look into distributed database models and event-driven patterns.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUEST GUIDELINES SECTION -->
+<section class="guest-guidelines-section reveal">
+  <div class="wrap guest-grid">
+    <div class="guest-copy">
+      <div class="eyebrow">Guest Authors</div>
+      <h2>Write for the Atelier Journal.</h2>
+      <p>Are you a practicing developer, designer, or creator with an opinion on software craft? We accept guest post proposals for our blog. Submissions should be highly technical, action-oriented, and focus on practical engineering details rather than high-level speculation.</p>
+      <div class="guest-details">
+        <div class="detail-row">
+          <strong>Technical Accuracy</strong>
+          <span>All code snippets must compile and Figma files must be structured cleanly.</span>
+        </div>
+        <div class="detail-row">
+          <strong>Submit a Pitch</strong>
+          <span>Send a brief, three-bullet pitch outlining your article structure to our editor.</span>
+        </div>
+      </div>
+    </div>
+    <div class="guest-img-container">
+      <img src="writer_guidelines.webp" alt="Guest Writing Guidelines" class="guest-img">
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER / STAY IN LOOP -->
+<section class="testimonials" style="padding-top: 40px;">
+  <div class="wrap">
+    <div class="t-shell reveal-scale" style="padding: 60px 40px; text-align: center; max-width: 720px;">
+      <div class="eyebrow" style="justify-content: center; margin-bottom: 12px;">Stay in the loop</div>
+      <h3 style="font-family: var(--display); font-size: 28px; margin-bottom: 16px;">Get craft tips twice a month</h3>
+      <p style="color: var(--muted); font-size: 15px; max-width: 480px; margin: 0 auto 30px; line-height: 1.6;">We publish detailed project write-ups, code snippets, and UI scoping checklists. No spam, ever.</p>
+      <div class="foot-form" style="max-width: 420px; margin: 0 auto; border-bottom-color: var(--line-strong);">
+        <input type="email" placeholder="Enter your email address" style="font-size: 15px; padding: 10px 0;">
+        <button style="font-size: 14px; font-weight: 700; color: var(--gold);">Notify me</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="index.html" class="logo">
+          <img src="logo_saffron_white.webp" alt="Stackly" class="logo-img">
+        </a>
+        <p>A project-based studio for people who'd rather ship one real thing than collect ten certificates.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Twitter"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V8z"/><path d="M10 9l5 3-5 3V9z"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Studio</h5>
+        <ul>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Hiring partners</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Learning Paths</a></li>
+          <li><a href="#">Workshops</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="courses.html#faq">FAQ</a></li>
+          <li><a href="#">Financing</a></li>
+          <li><a href="#">Gift a seat</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Community</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Stay in the loop</h5>
+        <div class="foot-form">
+          <input type="email" placeholder="you@email.com">
+          <button>Notify me</button>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Stackly Studio. All rights reserved.</span>
+      <span>Made for people who finish things.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="var(--parchment)" stroke-width="1.8"><path d="M8 13V3M3 8l5-5 5 5"/></svg>
+</button>
+
+<script src="main.js"></script>
+<script>
+/* ============================================================
+   BLOG POSTS DATA + RENDER
+   ============================================================ */
+const blogImages = {
+  design: 'design.webp',
+  code: 'code.webp',
+  writing: 'writing.webp',
+  sound: 'sound.webp'
+};
+const mentorImages = {
+  'Rae Solberg': 'mentor_rae.webp',
+  'Dev Okafor': 'mentor_dev.webp',
+  'Junko Amaya': 'mentor_junko.webp',
+  'Theo Marchetti': 'mentor_theo.webp',
+  'Nadia Reyes': 'mentor_rae.webp',
+  'Sam Whitcombe': 'mentor_dev.webp'
+};
+const posts = [
+  {cat:'design',date:'Jun 28, 2026',read:'5 min read',title:'Scoping down: The art of finishing what you start',desc:'Why most projects stall out in week three and how to aggressively cut features to guarantee a successful, beautiful launch.',author:'Rae Solberg',cls:'design'},
+  {cat:'code',date:'Jun 22, 2026',read:'8 min read',title:'Why we review PRs like we are on the same team',desc:'Tutoring goes beyond syntax. Learn how to write code reviews that foster architectural thinking and craft-oriented debugging.',author:'Dev Okafor',cls:'code'},
+  {cat:'writing',date:'Jun 15, 2026',read:'6 min read',title:'Overcoming the blank page in narrative prose',desc:'A practical set of structural templates fiction writers use to outline scenes, anchor conflict, and write with momentum.',author:'Junko Amaya',cls:'writing'},
+  {cat:'sound',date:'Jun 08, 2026',read:'7 min read',title:'The foley artist toolkit: Ableton templates',desc:'A walkthrough of custom mastering racks and recording tracks designed to streamline indie film scoring and clean mastering.',author:'Theo Marchetti',cls:'sound'},
+  {cat:'design',date:'May 30, 2026',read:'9 min read',title:'Why style systems fail: Figma component to CSS',desc:'A deep dive into bridging the gap between designer intentions in tokens and clean responsive styles in front-end production code.',author:'Nadia Reyes',cls:'design'},
+  {cat:'code',date:'May 18, 2026',read:'6 min read',title:'Animations that feel native: Physics of ease curves',desc:'How to use bezier parameters and physics-driven spring models in vanilla CSS and JavaScript to make UI feel alive and tactile.',author:'Sam Whitcombe',cls:'code'},
+];
+
+const grid = document.getElementById('blogGrid');
+if (grid) {
+  grid.innerHTML = posts.map(p=>`
+    <div class="blog-card reveal">
+      <div class="blog-thumb"><img src="${blogImages[p.cls]}" alt="${p.title}"></div>
+      <div class="blog-body">
+        <div class="blog-meta">
+          <span>${p.cat}</span>
+          <span>${p.date} · ${p.read}</span>
+        </div>
+        <h3>${p.title}</h3>
+        <p>${p.desc}</p>
+        <div class="blog-foot">
+          <div class="blog-author">
+            <img class="av" src="${mentorImages[p.author] || 'mentor_rae.webp'}" alt="${p.author}">
+            ${p.author}
+          </div>
+          <span class="blog-readmore">
+            Read article
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+          </span>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+/* ============================================================
+   AUDIO PLAYER WIDGET SCRIPT
+   ============================================================ */
+const tracks = {
+  tr1: { title: 'Episode 42: Bezier Curves & UI Ease Curves', host: 'Host: Sam Whitcombe', duration: '18:42', seconds: 1122 },
+  tr2: { title: 'Episode 41: Distributed Cache Replications', host: 'Host: Dev Okafor', duration: '24:15', seconds: 1455 },
+  tr3: { title: 'Episode 40: Figma Tokens & Design Ops', host: 'Host: Rae Solberg', duration: '15:30', seconds: 930 }
+};
+let playInterval = null;
+let currentSeconds = 0;
+let isPlaying = false;
+let currentTrackId = 'tr1';
+
+const playBtn = document.getElementById('playBtn');
+const progressFill = document.getElementById('progressFill');
+const timeStart = document.getElementById('timeStart');
+const timeEnd = document.getElementById('timeEnd');
+const playerTitle = document.getElementById('playerTitle');
+const playerHost = document.getElementById('playerHost');
+
+function formatTime(s) {
+  const m = Math.floor(s / 60);
+  const sec = s % 60;
+  return `${m}:${sec < 10 ? '0' : ''}${sec}`;
+}
+
+function updateProgress() {
+  const track = tracks[currentTrackId];
+  currentSeconds++;
+  if (currentSeconds >= track.seconds) {
+    clearInterval(playInterval);
+    isPlaying = false;
+    currentSeconds = 0;
+    playBtn.querySelector('.play-icon').style.display = 'block';
+    playBtn.querySelector('.pause-icon').style.display = 'none';
+  }
+  const pct = (currentSeconds / track.seconds) * 100;
+  progressFill.style.width = pct + '%';
+  timeStart.textContent = formatTime(currentSeconds);
+}
+
+if (playBtn) {
+  playBtn.addEventListener('click', () => {
+    isPlaying = !isPlaying;
+    if (isPlaying) {
+      playBtn.querySelector('.play-icon').style.display = 'none';
+      playBtn.querySelector('.pause-icon').style.display = 'block';
+      playInterval = setInterval(updateProgress, 1000);
+    } else {
+      playBtn.querySelector('.play-icon').style.display = 'block';
+      playBtn.querySelector('.pause-icon').style.display = 'none';
+      clearInterval(playInterval);
+    }
+  });
+}
+
+document.querySelectorAll('.playlist-track').forEach(trackEl => {
+  trackEl.addEventListener('click', () => {
+    document.querySelectorAll('.playlist-track').forEach(t => t.classList.remove('active'));
+    trackEl.classList.add('active');
+    
+    currentTrackId = trackEl.dataset.id;
+    const track = tracks[currentTrackId];
+    playerTitle.textContent = track.title;
+    playerHost.textContent = track.host;
+    timeEnd.textContent = track.duration;
+    timeStart.textContent = '0:00';
+    progressFill.style.width = '0%';
+    
+    clearInterval(playInterval);
+    currentSeconds = 0;
+    isPlaying = false;
+    playBtn.querySelector('.play-icon').style.display = 'block';
+    playBtn.querySelector('.pause-icon').style.display = 'none';
+  });
+});
+</script>
+</body>
+</html>

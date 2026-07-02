@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard — Stackly</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="dash-body">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="brand-section">
+    <div class="brand-icon">M</div>
+    <span class="brand-name">Stackly</span>
+  </div>
+  
+  <ul class="menu-list">
+    <li class="menu-item active">
+      <a href="#">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"></rect><rect x="14" y="3" width="7" height="7"></rect><rect x="14" y="14" width="7" height="7"></rect><rect x="3" y="14" width="7" height="7"></rect></svg>
+        Dashboard
+      </a>
+    </li>
+    <li class="menu-item">
+      <a href="#">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        Members
+      </a>
+    </li>
+    <li class="menu-item">
+      <a href="#">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+        Projects
+      </a>
+    </li>
+    <li class="menu-item">
+      <a href="#">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+        Messages
+      </a>
+    </li>
+    <li class="menu-item">
+      <a href="#">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        Client
+      </a>
+    </li>
+    <li class="menu-item">
+      <a href="#">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+        Workplan
+      </a>
+    </li>
+    <li class="menu-item logout">
+      <a href="index.html">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" y1="12" x2="9" y2="12"></line></svg>
+        Log out
+      </a>
+    </li>
+  </ul>
+</aside>
+
+<!-- MAIN CONTENT AREA -->
+<main class="main-content">
+  <!-- Header -->
+  <header class="dash-header">
+    <div class="welcome-box">
+      <span>Welcome to,</span>
+      <h1>
+        Agensip
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </h1>
+    </div>
+    
+    <div class="header-right">
+      <div class="search-box">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+        <input type="text" placeholder="Search on dashboard">
+      </div>
+      
+      <div class="notif-btn" onclick="alert('No new notifications');">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+        <div class="notif-badge"></div>
+      </div>
+      
+      <img src="mentor_rae.webp" alt="Rae Solberg" class="profile-pic">
+    </div>
+  </header>
+
+  <!-- Statistics Row -->
+  <section class="stats-row">
+    <!-- Project Statistics -->
+    <div class="dash-card">
+      <div class="card-header">
+        <h4>Project Statistics</h4>
+        <select class="select-filter">
+          <option>Yearly</option>
+          <option>Monthly</option>
+          <option>Weekly</option>
+        </select>
+      </div>
+      <div class="chart-container">
+        <svg class="chart-svg" viewBox="0 0 500 150" preserveAspectRatio="none">
+          <defs>
+            <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#fe218b" stop-opacity="0.25"></stop>
+              <stop offset="100%" stop-color="#fe218b" stop-opacity="0.00"></stop>
+            </linearGradient>
+          </defs>
+          <!-- Grid Lines -->
+          <line x1="0" y1="120" x2="500" y2="120" stroke="#f1f5f9" stroke-width="1"></line>
+          <line x1="0" y1="80" x2="500" y2="80" stroke="#f1f5f9" stroke-width="1"></line>
+          <line x1="0" y1="40" x2="500" y2="40" stroke="#f1f5f9" stroke-width="1"></line>
+          <!-- Area Fill -->
+          <path d="M 0 120 Q 50 115 80 90 T 160 85 T 240 60 T 320 80 T 400 50 T 480 30 L 500 30 L 500 150 L 0 150 Z" fill="url(#chartGrad)"></path>
+          <!-- Smooth Wave Stroke -->
+          <path d="M 0 120 Q 50 115 80 90 T 160 85 T 240 60 T 320 80 T 400 50 T 480 30 L 500 30" fill="none" stroke="#fe218b" stroke-width="3" stroke-linecap="round"></path>
+        </svg>
+        <div class="chart-labels">
+          <span>2014</span>
+          <span>2015</span>
+          <span>2016</span>
+          <span>2017</span>
+          <span>2018</span>
+          <span>2019</span>
+          <span>2020</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- About Projects Donut Chart -->
+    <div class="dash-card">
+      <div class="card-header">
+        <h4>About Projects</h4>
+      </div>
+      <div class="donut-grid">
+        <div class="donut-svg-container">
+          <svg width="100%" height="100%" viewBox="0 0 42 42" class="donut">
+            <circle class="donut-hole" cx="21" cy="21" r="15.915" fill="#fff"></circle>
+            <circle class="donut-ring" cx="21" cy="21" r="15.915" fill="transparent" stroke="#f1f5f9" stroke-width="3.5"></circle>
+            <!-- stroke-dasharray format: [dash-length] [gap-length] -->
+            <!-- Completed: 40% (cyan) -->
+            <circle class="donut-segment" cx="21" cy="21" r="15.915" fill="transparent" stroke="#24d6a9" stroke-width="3.5" stroke-dasharray="40 60" stroke-dashoffset="100"></circle>
+            <!-- In Progress: 40% (purple) -->
+            <circle class="donut-segment" cx="21" cy="21" r="15.915" fill="transparent" stroke="#6c5dd3" stroke-width="3.5" stroke-dasharray="40 60" stroke-dashoffset="60"></circle>
+            <!-- New: 15% (grey) -->
+            <circle class="donut-segment" cx="21" cy="21" r="15.915" fill="transparent" stroke="#64748b" stroke-width="3.5" stroke-dasharray="15 85" stroke-dashoffset="20"></circle>
+            <!-- Close to due: 5% (coral) -->
+            <circle class="donut-segment" cx="21" cy="21" r="15.915" fill="transparent" stroke="#ff754c" stroke-width="3.5" stroke-dasharray="5 95" stroke-dashoffset="5"></circle>
+          </svg>
+          <div class="donut-inner-text">100%</div>
+        </div>
+        <div class="donut-legend">
+          <div class="legend-item">
+            <div class="legend-label"><div class="legend-dot dot-new"></div>New</div>
+            <span class="legend-value">15%</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-label"><div class="legend-dot dot-progress"></div>In Progress</div>
+            <span class="legend-value">40%</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-label"><div class="legend-dot dot-completed"></div>Completed</div>
+            <span class="legend-value">40%</span>
+          </div>
+          <div class="legend-item">
+            <div class="legend-label"><div class="legend-dot dot-due"></div>Close to due</div>
+            <span class="legend-value">5%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Platform Stats -->
+    <div class="dash-card">
+      <div class="card-header">
+        <h4>Platform</h4>
+      </div>
+      <div class="platform-grid">
+        <div class="platform-cell">
+          <span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle></svg>
+            Website
+          </span>
+          <strong>95</strong>
+        </div>
+        <div class="platform-cell">
+          <span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect><line x1="12" y1="18" x2="12.01" y2="18"></line></svg>
+            iOS
+          </span>
+          <strong>72</strong>
+        </div>
+        <div class="platform-cell">
+          <span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+            Android
+          </span>
+          <strong>80</strong>
+        </div>
+        <div class="platform-cell">
+          <span>
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><line x1="9" y1="9" x2="15" y2="9"></line><line x1="9" y1="13" x2="15" y2="13"></line></svg>
+            Tablet
+          </span>
+          <strong>33</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Current Projects Section -->
+  <div class="section-title-row">
+    <h3>Current Project</h3>
+    <a href="#" class="see-all-link">SEE ALL</a>
+  </div>
+  
+  <section class="projects-grid">
+    <!-- Project Card 1 -->
+    <div class="project-card">
+      <div class="project-card-top">
+        <span class="badge ios">iOS</span>
+        <button class="project-options-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="5" r="1"></circle><circle cx="12" cy="19" r="1"></circle></svg>
+        </button>
+      </div>
+      <h5>Money Manager</h5>
+      <span class="project-date">Oct 27, 2020</span>
+      <div class="progress-label-row">
+        <span>New</span>
+        <span>0/10</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-bar new-bar"></div>
+      </div>
+      <div class="project-card-bottom">
+        <div class="avatar-stack">
+          <img src="mentor_dev.webp" alt="Dev Okafor">
+          <img src="mentor_rae.webp" alt="Rae Solberg">
+        </div>
+        <span class="project-files">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"></path></svg>
+          0 File
+        </span>
+      </div>
+    </div>
+
+    <!-- Project Card 2 -->
+    <div class="project-card">
+      <div class="project-card-top">
+        <span class="badge android">Android</span>
+        <button class="project-options-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="5" r="1"></circle><circle cx="12" cy="19" r="1"></circle></svg>
+        </button>
+      </div>
+      <h5>UI Beauty Care</h5>
+      <span class="project-date">Oct 19, 2020</span>
+      <div class="progress-label-row">
+        <span class="status-text">In Progress</span>
+        <span>8/16</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-bar progress-bar-purple" style="width: 50%;"></div>
+      </div>
+      <div class="project-card-bottom">
+        <div class="avatar-stack">
+          <img src="mentor_amy.webp" alt="Amy">
+          <img src="mentor_steve.webp" alt="Steve">
+        </div>
+        <span class="project-files">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"></path></svg>
+          8 File
+        </span>
+      </div>
+    </div>
+
+    <!-- Project Card 3 -->
+    <div class="project-card">
+      <div class="project-card-top">
+        <span class="badge tablet">Tablet</span>
+        <button class="project-options-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="5" r="1"></circle><circle cx="12" cy="19" r="1"></circle></svg>
+        </button>
+      </div>
+      <h5>Cashier Apps</h5>
+      <span class="project-date">Oct 20, 2020</span>
+      <div class="progress-label-row">
+        <span class="status-text">In Progress</span>
+        <span>5/10</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-bar progress-bar-blue" style="width: 50%;"></div>
+      </div>
+      <div class="project-card-bottom">
+        <div class="avatar-stack">
+          <img src="mentor_rae.webp" alt="Rae">
+          <img src="mentor_steve.webp" alt="Steve">
+          <img src="mentor_karen.webp" alt="Karen">
+        </div>
+        <span class="project-files">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"></path></svg>
+          5 File
+        </span>
+      </div>
+    </div>
+
+    <!-- Project Card 4 -->
+    <div class="project-card">
+      <div class="project-card-top">
+        <span class="badge completed">Android</span>
+        <button class="project-options-btn">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="1"></circle><circle cx="12" cy="5" r="1"></circle><circle cx="12" cy="19" r="1"></circle></svg>
+        </button>
+      </div>
+      <h5>Furniture Apps</h5>
+      <span class="project-date">Completed</span>
+      <div class="progress-label-row">
+        <span class="status-text" style="color: var(--success-accent);">Completed</span>
+        <span>10/10</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-bar completed-bar"></div>
+      </div>
+      <div class="project-card-bottom">
+        <div class="avatar-stack">
+          <img src="mentor_amy.webp" alt="Amy">
+          <img src="mentor_rae.webp" alt="Rae">
+        </div>
+        <span class="project-files">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21.44 11.05l-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"></path></svg>
+          10 File
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Current Clients Section -->
+  <div class="section-title-row">
+    <h3>Current Client</h3>
+    <a href="#" class="see-all-link">SEE ALL</a>
+  </div>
+
+  <section class="clients-grid">
+    <!-- Client Card 1 -->
+    <div class="client-card">
+      <h6>Austin Mahone</h6>
+      <div class="client-desc">Technology Company</div>
+      <div class="client-date">Sep 18, 2020 • 2:00 PM</div>
+    </div>
+    
+    <!-- Client Card 2 -->
+    <div class="client-card">
+      <h6>Ellisa Adrich</h6>
+      <div class="client-desc">Government Company</div>
+      <div class="client-date">Sep 17, 2020 • 1:00 PM</div>
+    </div>
+    
+    <!-- Client Card 3 -->
+    <div class="client-card">
+      <h6>Kalina Almero</h6>
+      <div class="client-desc">Individual Company</div>
+      <div class="client-date">Sep 17, 2020 • 9:00 AM</div>
+    </div>
+    
+    <!-- Client Card 4 -->
+    <div class="client-card">
+      <h6>Caldwell Deric</h6>
+      <div class="client-desc">Food &amp; Beverages</div>
+      <div class="client-date">Sep 16, 2020 • 10:00 AM</div>
+    </div>
+    
+    <!-- Client Card 5 -->
+    <div class="client-card">
+      <h6>Kesha Theoder</h6>
+      <div class="client-desc">Technology Company</div>
+      <div class="client-date">Sep 15, 2020 • 3:00 PM</div>
+    </div>
+  </section>
+</main>
+
+</body>
+</html>

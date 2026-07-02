@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Us — Stackly</title>
+<meta name="description" content="Reach out to the Stackly team for help choosing a track, scoping a custom brief, or matching with hiring partners.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- BACKGROUND -->
+<div class="bg-field">
+  <div class="blob blob-1" id="blob1"></div>
+  <div class="blob blob-2" id="blob2"></div>
+  <div class="blob blob-3" id="blob3"></div>
+  <div class="grid-overlay"></div>
+</div>
+
+<!-- NAV -->
+<header id="siteHeader">
+  <div class="wrap">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="logo_saffron_white.webp" alt="Stackly" class="logo-img">
+      </a>
+      <div class="nav-links">
+        <img src="logo_saffron_white.webp" alt="Stackly" class="menu-logo">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html" class="active">Contact</a>
+        <a href="login.html" class="nav-mobile-only">Login</a>
+        <a href="signup.html" class="menu-cta">Apply Now</a>
+      </div>
+      <div class="nav-actions">
+        <a href="login.html" class="nav-login nav-desktop-only">Login</a>
+        <a href="signup.html" class="nav-cta"><span>Apply Now</span></a>
+      </div>
+      <div class="burger" id="burger"><span></span><span></span><span></span></div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- CONTACT HERO -->
+<section class="hero" style="min-height: 70vh; padding: 180px 0 40px;">
+  <div class="wrap">
+    <div class="section-head reveal" style="max-width: 800px; margin-bottom: 0;">
+      <div class="eyebrow">Get in touch</div>
+      <h1 style="font-size: clamp(38px, 5vw, 68px); margin-bottom: 24px;">Let's build together.</h1>
+      <p style="font-size: 20px; max-width: 600px; line-height: 1.6;">Have questions about pricing, curriculum fit, or enterprise training? Send us a message and we'll reply within one business day.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section" style="padding-top: 20px;">
+  <div class="wrap contact-grid">
+    
+    <!-- Contact Form -->
+    <div class="contact-card reveal">
+      <form id="contactForm" onsubmit="event.preventDefault(); alert('Message sent successfully! Our team will reach out shortly.');">
+        <div class="contact-form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" required placeholder="Jane Doe" class="contact-form-input">
+        </div>
+        <div class="contact-form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required placeholder="jane@example.com" class="contact-form-input">
+        </div>
+        <div class="contact-form-group">
+          <label for="track">Discipline of Interest</label>
+          <select id="track" class="contact-form-select">
+            <option value="none">Choose a track (Optional)</option>
+            <option value="design">Interaction Design</option>
+            <option value="code">Full-Stack Systems</option>
+            <option value="writing">Narrative Writing</option>
+            <option value="sound">Sound Design</option>
+            <option value="other">General Inquiry</option>
+          </select>
+        </div>
+        <div class="contact-form-group">
+          <label for="message">Your Message</label>
+          <textarea id="message" required placeholder="Tell us about what you want to scope or build..." class="contact-form-textarea"></textarea>
+        </div>
+        <button type="submit" class="btn-primary" style="border: none; width: 100%; justify-content: center; font-size: 15px; padding: 16px;">
+          Send Message
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+        </button>
+      </form>
+    </div>
+
+    <!-- Contact Info Details -->
+    <div class="contact-details reveal">
+      <div class="detail-item">
+        <h4>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+          Direct Support
+        </h4>
+        <p>For questions on registration, cohort rolls, or billing, email: <strong style="color: var(--parchment);">support@meridian.studio</strong></p>
+      </div>
+
+      <div class="detail-item">
+        <h4>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          The Studio
+        </h4>
+        <p>Stackly HQ<br>108 Pine Street, Suite 4A<br>San Francisco, CA 94111</p>
+      </div>
+
+      <div class="detail-item">
+        <h4>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          Hiring Partners
+        </h4>
+        <p>Interested in hiring graduates or sponsoring a custom team brief? Get in touch at <strong style="color: var(--parchment);">partners@meridian.studio</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPUS SECTION -->
+<section class="campus-section reveal">
+  <div class="wrap campus-grid">
+    <div class="campus-img-container">
+      <img src="campus_workspace.webp" alt="Stackly Open Studio" class="campus-img">
+    </div>
+    <div class="campus-copy">
+      <div class="eyebrow">Weekly Open Studio</div>
+      <h2>Join our virtual campus for live Q&A.</h2>
+      <p>Every Thursday at 5:00 PM PST, we open our virtual campus rooms for prospective students. You can drop in to review course briefs, check out past student portfolio submissions, meet mentors, and ask the team any curriculum or financing questions.</p>
+      <div class="campus-info-row">
+        <div>
+          <strong>Next Session:</strong>
+          <span>Thursday, 5:00 PM PST</span>
+        </div>
+        <div>
+          <strong>Location:</strong>
+          <span>Stackly Discord & Huddle Room</span>
+        </div>
+      </div>
+      <a href="#" class="btn-primary" onclick="event.preventDefault(); alert('Calendar invite simulated! Session details sent to your clipboard.');">Add to Calendar</a>
+    </div>
+  </div>
+</section>
+
+<!-- MENTOR CLINIC BOOKER -->
+<section class="clinic-booking-section reveal" style="padding: 100px 0;">
+  <div class="wrap booking-grid">
+    <div class="booking-copy">
+      <div class="eyebrow">Project Clinic</div>
+      <h2>Book a 1:1 project scoping clinic huddle.</h2>
+      <p>Not sure if your project idea fits the 10-week timeline? Secure a free 15-minute scoping huddle with a lead mentor to trim your MVP down to a ship-ready state.</p>
+      
+      <!-- Interactive Booking Widget -->
+      <div class="booking-widget">
+        <div class="widget-mentor-selector">
+          <strong>Select a Mentor Focus</strong>
+          <div class="mentor-buttons">
+            <button class="mentor-btn active" data-mentor="design">Rae (Design)</button>
+            <button class="mentor-btn" data-mentor="code">Dev (Code)</button>
+            <button class="mentor-btn" data-mentor="sound">Theo (Sound)</button>
+          </div>
+        </div>
+        
+        <div class="widget-slots-selector">
+          <strong>Available Slots (PST)</strong>
+          <div class="slots-grid" id="slotsGrid">
+            <!-- Dynamic Slots -->
+          </div>
+        </div>
+        
+        <div class="booking-summary" id="bookingSummary" style="display:none;">
+          <p>Scoping Clinic with <strong id="summaryMentor">Rae</strong> on <strong id="summaryTime">Thursday, 2:00 PM</strong></p>
+          <button class="btn-primary" onclick="confirmBooking()" style="border:none; width:100%; justify-content:center; padding: 12px;">Confirm Huddle</button>
+        </div>
+      </div>
+    </div>
+    <div class="booking-img-container">
+      <img src="office_hours.webp" alt="Office Hours" class="booking-img">
+    </div>
+  </div>
+</section>
+
+<!-- CORPORATE HIRING SECTION -->
+<section class="corporate-hiring-section reveal">
+  <div class="wrap corporate-grid">
+    <div class="corporate-copy">
+      <div class="eyebrow">Enterprise &amp; Sponsoring</div>
+      <h2>Sponsor a cohort brief.</h2>
+      <p>Partner with Stackly to solve design or engineering problems. Companies can sponsor custom cohort briefs, giving students the opportunity to build solution systems for real enterprise problems. Your engineering leads can join critiques and preview top-performing builders in action.</p>
+      <div class="corporate-bullets">
+        <div class="bullet-item">
+          <strong>Hiring Previews</strong>
+          <span>Access student GitHub files and Figma review comments directly.</span>
+        </div>
+        <div class="bullet-item">
+          <strong>Sponsored Briefs</strong>
+          <span>Present custom problems for Capstone project considerations.</span>
+        </div>
+      </div>
+    </div>
+    <div class="corporate-img-container">
+      <img src="corporate_hiring.webp" alt="Corporate Workshop" class="corporate-img">
+    </div>
+  </div>
+</section>
+
+<!-- PRESS INQUIRIES SECTION -->
+<section class="press-inquiries-section reveal">
+  <div class="wrap press-grid">
+    <div class="press-img-container">
+      <img src="press_inquiries.webp" alt="Press Kit" class="press-img">
+    </div>
+    <div class="press-copy">
+      <div class="eyebrow">Press &amp; Media</div>
+      <h2>Press &amp; media assets.</h2>
+      <p>Writing an article or hosting a podcast about Stackly's studio model? We offer standard press kits containing logos, photography assets, and facts/statistics. Get in touch with our media desk for quotes or interview scheduling.</p>
+      <ul class="press-list">
+        <li><strong>Press Assets:</strong> Download branding packages and vector logo files.</li>
+        <li><strong>Interviews:</strong> Coordinate interview requests with our founders or cohort mentors.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- MAP SECTION -->
+<section class="map-section reveal">
+  <div class="wrap">
+    <div class="section-head" style="text-align:center;margin:0 auto 48px;">
+      <div class="eyebrow" style="justify-content:center;">Find Us</div>
+      <h2>Visit the studio.</h2>
+    </div>
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.086573543305!2d-122.39849968468166!3d37.7912189797555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80858062b8b4b8b7%3A0x8b8b8b8b8b8b8b8b!2s108%20Pine%20St%2C%20San%20Francisco%2C%20CA%2094111!5e0!3m2!1sen!2sus!4v1" width="100%" height="400" style="border:0;border-radius:20px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="index.html" class="logo">
+          <img src="logo_saffron_white.webp" alt="Stackly" class="logo-img">
+        </a>
+        <p>A project-based studio for people who'd rather ship one real thing than collect ten certificates.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Twitter"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V8z"/><path d="M10 9l5 3-5 3V9z"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h5>Quick Links</h5>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Studio</h5>
+        <ul>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Hiring partners</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Learning Paths</a></li>
+          <li><a href="#">Workshops</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="courses.html#faq">FAQ</a></li>
+          <li><a href="#">Financing</a></li>
+          <li><a href="#">Gift a seat</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Community</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Stay in the loop</h5>
+        <div class="foot-form">
+          <input type="email" placeholder="you@email.com">
+          <button>Notify me</button>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Stackly Studio. All rights reserved.</span>
+      <span>Made for people who finish things.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="var(--parchment)" stroke-width="1.8"><path d="M8 13V3M3 8l5-5 5 5"/></svg>
+</button>
+
+<script src="main.js"></script>
+<script>
+/* ============================================================
+   CLINIC BOOKING WIDGET SCRIPT
+   ============================================================ */
+const mentorSlots = {
+  design: {
+    name: 'Rae Solberg',
+    slots: ['Thursday, 2:00 PM', 'Thursday, 3:30 PM', 'Friday, 10:00 AM']
+  },
+  code: {
+    name: 'Dev Okafor',
+    slots: ['Wednesday, 4:00 PM', 'Thursday, 11:00 AM', 'Thursday, 1:30 PM']
+  },
+  sound: {
+    name: 'Theo Marchetti',
+    slots: ['Tuesday, 10:30 AM', 'Wednesday, 2:00 PM', 'Friday, 3:00 PM']
+  }
+};
+let selectedMentor = 'design';
+let selectedTimeSlot = '';
+
+function renderSlots() {
+  const grid = document.getElementById('slotsGrid');
+  if (!grid) return;
+  const current = mentorSlots[selectedMentor];
+  grid.innerHTML = current.slots.map(s => `
+    <button class="slot-btn ${selectedTimeSlot===s?'active':''}" data-slot="${s}">${s}</button>
+  `).join('');
+  
+  grid.querySelectorAll('.slot-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      selectedTimeSlot = btn.dataset.slot;
+      document.querySelectorAll('.slot-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      
+      const summary = document.getElementById('bookingSummary');
+      const sMentor = document.getElementById('summaryMentor');
+      const sTime = document.getElementById('summaryTime');
+      if (summary && sMentor && sTime) {
+        sMentor.textContent = mentorSlots[selectedMentor].name;
+        sTime.textContent = selectedTimeSlot;
+        summary.style.display = 'block';
+        summary.style.opacity = 0;
+        setTimeout(() => { summary.style.opacity = 1; }, 50);
+      }
+    });
+  });
+}
+
+document.querySelectorAll('.mentor-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.mentor-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    selectedMentor = btn.dataset.mentor;
+    selectedTimeSlot = '';
+    
+    const summary = document.getElementById('bookingSummary');
+    if (summary) summary.style.display = 'none';
+    
+    renderSlots();
+  });
+});
+
+function confirmBooking() {
+  alert(`Booking confirmed with ${mentorSlots[selectedMentor].name} for ${selectedTimeSlot}! A calendar invitation has been sent to your registered email.`);
+  const summary = document.getElementById('bookingSummary');
+  if (summary) summary.style.display = 'none';
+  selectedTimeSlot = '';
+  renderSlots();
+}
+
+renderSlots();
+</script>
+</body>
+</html>

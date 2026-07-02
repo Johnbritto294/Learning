@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cohorts &amp; Pricing — Stackly</title>
+<meta name="description" content="Explore Stackly's 10-week project-based courses in design, code, writing, and sound. See tuition rates, syllabus details, and FAQs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- BACKGROUND -->
+<div class="bg-field">
+  <div class="blob blob-1" id="blob1"></div>
+  <div class="blob blob-2" id="blob2"></div>
+  <div class="blob blob-3" id="blob3"></div>
+  <div class="grid-overlay"></div>
+</div>
+
+<!-- NAV -->
+<header id="siteHeader">
+  <div class="wrap">
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="logo_saffron_white.webp" alt="Stackly" class="logo-img">
+      </a>
+      <div class="nav-links">
+        <img src="logo_saffron_white.webp" alt="Stackly" class="menu-logo">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html" class="active">Courses</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="nav-mobile-only">Login</a>
+        <a href="signup.html" class="menu-cta">Apply Now</a>
+      </div>
+      <div class="nav-actions">
+        <a href="login.html" class="nav-login nav-desktop-only">Login</a>
+        <a href="signup.html" class="nav-cta"><span>Apply Now</span></a>
+      </div>
+      <div class="burger" id="burger"><span></span><span></span><span></span></div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- COURSES HERO -->
+<section class="hero" style="min-height: 70vh; padding: 180px 0 40px;">
+  <div class="wrap">
+    <div class="section-head reveal" style="max-width: 800px; margin-bottom: 0;">
+      <div class="eyebrow">The Curriculum</div>
+      <h1 style="font-size: clamp(38px, 5vw, 68px); margin-bottom: 24px;">Pick your discipline. Master your craft.</h1>
+      <p style="font-size: 20px; max-width: 600px; line-height: 1.6;">Our cohorts run for ten weeks with a limit of 18 students per track. Select a track to see details and apply.</p>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES SECTION -->
+<section class="courses" style="padding-top: 20px;">
+  <div class="wrap">
+    <div class="section-top reveal">
+      <div class="section-head" style="margin-bottom:0; max-width: 400px;">
+        <h2>Available cohorts</h2>
+      </div>
+      <div class="filter-row" id="filterRow">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="design">Design</button>
+        <button class="filter-btn" data-filter="code">Code</button>
+        <button class="filter-btn" data-filter="writing">Writing</button>
+        <button class="filter-btn" data-filter="sound">Sound</button>
+      </div>
+    </div>
+
+    <div class="course-grid" id="courseGrid">
+      <!-- Courses dynamically loaded -->
+    </div>
+</section>
+
+<!-- CRITIQUE SECTION -->
+<section class="critique-section reveal">
+  <div class="wrap critique-grid">
+    <div class="critique-img-container">
+      <img src="critique_session.webp" alt="Critique Session" class="critique-img">
+    </div>
+    <div class="critique-copy">
+      <div class="eyebrow">Grading & Review</div>
+      <h2>Get reviewed like a professional.</h2>
+      <p>No rubrics, no grading curves. Your mentor reviews your design prototypes or engineering pull requests exactly the way they review their team's code at work. You'll get detailed, line-by-line markups and constructive video annotations showing you exactly how to level up your craft.</p>
+      <ul class="critique-list">
+        <li><strong>Figma Design Overlays:</strong> Direct comments on your spatial decisions.</li>
+        <li><strong>GitHub Pull Requests:</strong> Clean git histories, clean commits, architectural reviews.</li>
+        <li><strong>Video Annotations:</strong> Walkthrough screencasts explaining the "why" behind changes.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CAPSTONE SECTION -->
+<section class="capstone-section reveal">
+  <div class="wrap capstone-grid">
+    <div class="capstone-copy">
+      <div class="eyebrow">The Capstone</div>
+      <h2>Your graduation masterpiece.</h2>
+      <p>The final three weeks of every cohort are dedicated exclusively to your Capstone project. Instead of completing mock assignments, you will design, scope, write, or engineer a production-ready system from scratch. Your capstone is reviewed by our industry advisory board before publication.</p>
+      <div class="capstone-milestones">
+        <div class="milestone-card">
+          <strong>Proposal & Scope</strong>
+          <p>Create a concrete brief defining your features, dependencies, and timeline.</p>
+        </div>
+        <div class="milestone-card">
+          <strong>Advisory Board Review</strong>
+          <p>Present your working prototype to active developers and creative leads.</p>
+        </div>
+      </div>
+    </div>
+    <div class="capstone-img-container">
+      <img src="capstone_project.webp" alt="Capstone Dashboard" class="capstone-img">
+    </div>
+  </div>
+</section>
+
+<!-- THE 10-WEEK JOURNEY TIMELINE -->
+<section class="timeline-journey-section reveal" style="padding: 100px 0;">
+  <div class="wrap journey-grid">
+    <div class="journey-copy">
+      <div class="eyebrow">Interactive Roadmap</div>
+      <h2>The 10-Week Studio Journey.</h2>
+      <p>Click on any milestone below to see exactly what you'll build, present, and deploy during each phase of the cohort.</p>
+      
+      <div class="journey-navigation">
+        <button class="journey-nav-btn active" data-phase="phase1">Weeks 1-3: Foundations</button>
+        <button class="journey-nav-btn" data-phase="phase2">Weeks 4-6: Sprints</button>
+        <button class="journey-nav-btn" data-phase="phase3">Weeks 7-8: Critique</button>
+        <button class="journey-nav-btn" data-phase="phase4">Weeks 9-10: Launch</button>
+      </div>
+      
+      <div class="journey-card" id="journeyCard">
+        <h3>Scope & Architecture (Weeks 1-3)</h3>
+        <p>Define your core product specs, draft user stories, wireframe UI patterns, and initialize clean Git structures. You'll review your scope with a mentor to ensure it can be finished within constraints.</p>
+        <div class="journey-deliverables">
+          <strong>Key Deliverable:</strong>
+          <span>Approved product brief, working Figma file, and initialized GitHub repo.</span>
+        </div>
+      </div>
+    </div>
+    <div class="journey-img-container">
+      <img src="curriculum_timeline.webp" alt="Curriculum Journey" class="journey-img">
+    </div>
+  </div>
+</section>
+
+<!-- FINANCING SECTION -->
+<section class="financing-section reveal">
+  <div class="wrap financing-grid">
+    <div class="financing-img-container">
+      <img src="tuition_options.webp" alt="Tuition Options" class="financing-img">
+    </div>
+    <div class="financing-copy">
+      <div class="eyebrow">Tuition Options</div>
+      <h2>Flexible paths to enrollment.</h2>
+      <p>We are committed to making our cohorts accessible to dedicated builders worldwide. We offer monthly installment plans, income-share options, and a limited number of full/partial diversity scholarships for underrepresented talent in tech.</p>
+      <ul class="financing-list">
+        <li><strong>Monthly Splits:</strong> Pay in equal monthly sums across the 10 weeks of the cohort.</li>
+        <li><strong>Diversity Scholarships:</strong> Grants covering up to 100% tuition for eligible students.</li>
+        <li><strong>Employer Sponsorships:</strong> Over 40% of our students get tuition reimbursed by their company.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING SECTION -->
+<section class="pricing" id="pricing">
+  <div class="wrap">
+    <div class="section-head reveal" style="margin-left:auto;margin-right:auto;text-align:center;">
+      <div class="eyebrow" style="justify-content:center;">Enrollment</div>
+      <h2>Tuition plans</h2>
+      <p style="margin-left:auto;margin-right:auto;">Every track can be paid monthly across the cohort length, or in full for a 15% discount.</p>
+    </div>
+    <div class="toggle-row">
+      <span class="on" id="labelMonthly">Pay monthly</span>
+      <button class="switch" id="switchBtn"></button>
+      <span id="labelYearly">Pay in full</span>
+      <span class="save-badge">Save 15%</span>
+    </div>
+    <div class="price-grid" id="priceGrid"></div>
+  </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div class="eyebrow">Questions</div>
+      <h2>Before you enrol</h2>
+    </div>
+    <div class="faq-shell" id="faqShell"></div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="wrap">
+    <div class="cta-shell reveal-scale">
+      <div class="eyebrow" style="justify-content:center;">Have a unique project?</div>
+      <h2>Discuss your scope with a mentor before applying.</h2>
+      <p>We host weekly scoping clinics to help you trim your idea into a finishable MVP.</p>
+      <a href="contact.html" class="btn-primary" style="display:inline-flex;">
+        Talk to a mentor
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="index.html" class="logo">
+          <img src="logo_saffron_white.webp" alt="Stackly" class="logo-img">
+        </a>
+        <p>A project-based studio for people who'd rather ship one real thing than collect ten certificates.</p>
+        <div class="social-row">
+          <a href="#" aria-label="Twitter"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 8a3 3 0 0 1 3-3h14a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3V8z"/><path d="M10 9l5 3-5 3V9z"/></svg></a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h5>Learn</h5>
+        <ul>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="about.html#roadmap">How it works</a></li>
+          <li><a href="about.html#mentors">Mentors</a></li>
+          <li><a href="about.html#showcase">Student work</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Studio</h5>
+        <ul>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Hiring partners</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Learning Paths</a></li>
+          <li><a href="#">Workshops</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Support</h5>
+        <ul>
+          <li><a href="courses.html#faq">FAQ</a></li>
+          <li><a href="#">Financing</a></li>
+          <li><a href="#">Gift a seat</a></li>
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Community</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h5>Stay in the loop</h5>
+        <div class="foot-form">
+          <input type="email" placeholder="you@email.com">
+          <button>Notify me</button>
+        </div>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Stackly Studio. All rights reserved.</span>
+      <span>Made for people who finish things.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top">
+  <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="var(--parchment)" stroke-width="1.8"><path d="M8 13V3M3 8l5-5 5 5"/></svg>
+</button>
+
+<script src="main.js"></script>
+<script>
+/* ============================================================
+   COURSES DATA + RENDER
+   ============================================================ */
+const courseImages = {
+  design: 'design.webp',
+  code: 'code.webp',
+  writing: 'writing.webp',
+  sound: 'sound.webp'
+};
+const mentorImages = {
+  'Rae Solberg': 'mentor_rae.webp',
+  'Dev Okafor': 'mentor_dev.webp',
+  'Junko Amaya': 'mentor_junko.webp',
+  'Theo Marchetti': 'mentor_theo.webp',
+  'Nadia Reyes': 'mentor_rae.webp',
+  'Sam Whitcombe': 'mentor_dev.webp'
+};
+const courses = [
+  {cat:'design',badge:'Live cohort',title:'Interaction Design Studio',desc:'Design and prototype a real product flow, critiqued weekly by a senior product designer.',mentor:'Rae Solberg',price:'$890',cls:'design'},
+  {cat:'code',badge:'3 seats left',title:'Full-Stack Systems',desc:'Build and deploy an API-backed application with a working engineer reviewing your PRs.',mentor:'Dev Okafor',price:'$960',cls:'code'},
+  {cat:'writing',badge:'Open enrol',title:'Narrative Writing Lab',desc:'Draft, workshop and publish a serialized short piece with a working fiction editor.',mentor:'Junko Amaya',price:'$640',cls:'writing'},
+  {cat:'sound',badge:'New',title:'Sound Design Foundations',desc:'Score a short film scene from scratch, mixed and mastered with a working sound designer.',mentor:'Theo Marchetti',price:'$720',cls:'sound'},
+  {cat:'design',badge:'Popular',title:'Brand Systems',desc:'Build a full identity system — mark, type, motion — for a real early-stage company.',mentor:'Nadia Reyes',price:'$850',cls:'design'},
+  {cat:'code',badge:'Live cohort',title:'Frontend Craft',desc:'Ship a polished, animated interface with a mentor who reviews for craft, not just function.',mentor:'Sam Whitcombe',price:'$780',cls:'code'},
+];
+
+const grid = document.getElementById('courseGrid');
+if (grid) {
+  grid.innerHTML = courses.map(c=>`
+    <div class="course-card reveal" data-cat="${c.cat}">
+      <div class="course-thumb"><img src="${courseImages[c.cls]}" alt="${c.title}"><span class="course-badge">${c.badge}</span></div>
+      <div class="course-body">
+        <span class="course-cat">${c.cat}</span>
+        <h3>${c.title}</h3>
+        <p>${c.desc}</p>
+        <div class="course-foot">
+          <div class="mentor-mini">
+            <img class="av" src="${mentorImages[c.mentor] || 'mentor_rae.webp'}" alt="${c.mentor}">
+            ${c.mentor}
+          </div>
+          <div class="course-price">${c.price}</div>
+        </div>
+      </div>
+    </div>
+  `).join('');
+
+  document.querySelectorAll('.course-card').forEach(el=>{
+    el.addEventListener('mousemove', e=>{
+      const r = el.getBoundingClientRect();
+      const px = (e.clientX-r.left)/r.width-0.5;
+      const py = (e.clientY-r.top)/r.height-0.5;
+      el.style.transform = `perspective(900px) rotateY(${px*6}deg) rotateX(${-py*6}deg) translateY(-4px)`;
+    });
+    el.addEventListener('mouseleave', ()=> el.style.transform = '');
+  });
+}
+
+/* filter buttons */
+document.querySelectorAll('.filter-btn').forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const f = btn.dataset.filter;
+    document.querySelectorAll('.course-card').forEach(card=>{
+      const show = f==='all' || card.dataset.cat===f;
+      card.style.display = show ? '' : 'none';
+    });
+  });
+});
+
+/* ============================================================
+   PRICING
+   ============================================================ */
+const plans = [
+  {name:'Single Track',m:210,y:178,desc:'One discipline, one cohort, full mentor access.',feats:['One 10-week cohort','Weekly live studio','1:1 mentor critique','Portfolio page']},
+  {name:'Full Studio',m:340,y:289,desc:'Everything, plus cross-discipline studio time.',feats:['Any two cohorts','Weekly live studio','Priority mentor slots','Portfolio + hiring intro','Alumni community access'],featured:true},
+  {name:'Team Cohort',m:280,y:238,desc:'For teams of 3+ upskilling together.',feats:['Custom brief track','Dedicated mentor pod','Manager progress reports','Flexible scheduling']},
+];
+function renderPricing(yearly){
+  const priceGrid = document.getElementById('priceGrid');
+  if (!priceGrid) return;
+  priceGrid.innerHTML = plans.map(p=>`
+    <div class="price-card reveal ${p.featured?'featured':''}">
+      <span class="price-name">${p.name}</span>
+      <div class="price-amount">$${yearly?p.y:p.m}<span>/${yearly?'mo, billed yearly':'month'}</span></div>
+      <p class="price-desc">${p.desc}</p>
+      <ul class="price-features">
+        ${p.feats.map(f=>`<li><svg width="15" height="15" viewBox="0 0 15 15" fill="none" stroke="#dfa13d" stroke-width="1.8"><path d="M2 8l4 4 7-8"/></svg>${f}</li>`).join('')}
+      </ul>
+      <a href="#" class="price-btn">Enrol now</a>
+    </div>
+  `).join('');
+}
+renderPricing(false);
+const switchBtn = document.getElementById('switchBtn');
+if (switchBtn) {
+  switchBtn.addEventListener('click', ()=>{
+    const yearly = !switchBtn.classList.contains('yearly');
+    switchBtn.classList.toggle('yearly', yearly);
+    document.getElementById('labelMonthly').classList.toggle('on', !yearly);
+    document.getElementById('labelYearly').classList.toggle('on', yearly);
+    renderPricing(yearly);
+  });
+}
+
+/* ============================================================
+   FAQ
+   ============================================================ */
+const faqs = [
+  {q:'Do I need prior experience to apply?',a:'Most tracks expect some basic familiarity — you should know your way around the core tool of your discipline. Mentors will assess fit during a short application call.'},
+  {q:'What happens if I miss the live studio sessions?',a:'Every session is recorded, and mentors offer one async catch-up slot per week. That said, live participation is where most of the value comes from, so we ask for a real attendance commitment.'},
+  {q:'Is there a payment plan?',a:'Yes — every track can be paid monthly across the cohort length, or in full for a 15% discount, shown in the toggle above.'},
+  {q:'What if my project doesn\u2019t get finished in ten weeks?',a:'Scoping down to something finishable is part of week one. If life happens, you can roll into the next cohort\u2019s final two weeks at no extra cost.'},
+];
+const faqShell = document.getElementById('faqShell');
+if (faqShell) {
+  faqShell.innerHTML = faqs.map((f,i)=>`
+    <div class="faq-item ${i===0?'open':''}">
+      <button class="faq-q"><span>${f.q}</span><span class="plus"></span></button>
+      <div class="faq-a"><p>${f.a}</p></div>
+    </div>
+  `).join('');
+  
+  document.querySelectorAll('.faq-item').forEach(item=>{
+    const a = item.querySelector('.faq-a');
+    if(item.classList.contains('open')) a.style.maxHeight = a.scrollHeight+'px';
+    item.querySelector('.faq-q').addEventListener('click', ()=>{
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(o=>{o.classList.remove('open');o.querySelector('.faq-a').style.maxHeight=null;});
+      if(!isOpen){ item.classList.add('open'); a.style.maxHeight = a.scrollHeight+'px'; }
+    });
+  });
+}
+
+/* ============================================================
+   JOURNEY ROADMAP TIMELINE SCRIPT
+   ============================================================ */
+const journeyPhases = {
+  phase1: {
+    title: 'Scope & Architecture (Weeks 1-3)',
+    desc: 'Define your core product specs, draft user stories, wireframe UI patterns, and initialize clean Git structures. You\'ll review your scope with a mentor to ensure it can be finished within constraints.',
+    del: 'Approved product brief, working Figma file, and initialized GitHub repo.'
+  },
+  phase2: {
+    title: 'Core Development Sprints (Weeks 4-6)',
+    desc: 'Start building! Write tests, establish code patterns, and develop core flows. You\'ll have access to our co-working rooms to screenshare and get unstuck in real-time with peer support.',
+    del: 'Fully functional database model, initial API integrations, and core navigation.'
+  },
+  phase3: {
+    title: 'Critique & Refine (Weeks 7-8)',
+    desc: 'Present your mid-way prototype to a panel of mentors. Critique is specific and covers accessibility, clean responsive styles, and performance profiles.',
+    del: 'Working app deployed to a staging subdomain and a detailed feedback report.'
+  },
+  phase4: {
+    title: 'Production Launch (Weeks 9-10)',
+    desc: 'Address critique revisions, polish UI details, profile performance metrics, and launch your project publicly on Twitter, LinkedIn, or Product Hunt.',
+    del: 'Fully polished production app under custom domains, custom portfolio page, and hiring intro.'
+  }
+};
+document.querySelectorAll('.journey-nav-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.journey-nav-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const phase = btn.dataset.phase;
+    const data = journeyPhases[phase];
+    const card = document.getElementById('journeyCard');
+    if (card && data) {
+      card.style.opacity = 0;
+      setTimeout(() => {
+        card.innerHTML = `
+          <h3>${data.title}</h3>
+          <p>${data.desc}</p>
+          <div class="journey-deliverables">
+            <strong>Key Deliverable:</strong>
+            <span>${data.del}</span>
+          </div>
+        `;
+        card.style.opacity = 1;
+      }, 150);
+    }
+  });
+});
+</script>
+</body>
+</html>
